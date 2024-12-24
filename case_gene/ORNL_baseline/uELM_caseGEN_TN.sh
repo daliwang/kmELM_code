@@ -43,15 +43,27 @@ cd "${CASEDIR}"
 
 ./xmlchange DATM_CLMNCEP_YR_END="2014"
 
-./xmlchange ATM_NCPL=24
+./xmlchange ATM_NCPL="24"
 
-./xmlchange STOP_N=30
+./xmlchange STOP_N="30"
 
-./xmlchange STOP_OPTION=ndays
+./xmlchange STOP_OPTION="ndays"
 
-./xmlchange NTASKS_LND=128
+./xmlchange NTASKS_LND="128"
+./xmlchange NTASKS_ATM="10"
+./xmlchange NTASKS_OCN="1"
+./xmlchange NTASKS_WAV="1"
+./xmlchange NTASKS_ICE="1"
+./xmlchange NTASKS_ROF="1"
 
-./xmlchange MAX_MPITASKS_PER_NODE=128
+./xmlchange NTASKS_PER_INST_OCN="1"
+./xmlchange NTASKS_PER_INST_WAV="1"
+./xmlchange NTASKS_PER_INST_GLC="1"
+./xmlchange NTASKS_PER_INST_ICE="1"
+./xmlchange NTASKS_PER_INST_ROF="1"
+
+
+./xmlchange MAX_MPITASKS_PER_NODE="128"
 
 ./xmlchange ATM_DOMAIN_PATH="${CASE_DATA}/domain_surfdata/"
 
