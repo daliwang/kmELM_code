@@ -43,28 +43,21 @@ cd "${CASEDIR}"
 ./xmlchange DATM_MODE="uELM_TES"
 
 ./xmlchange DATM_CLMNCEP_YR_START="1980"
+./xmlchange DATM_CLMNCEP_YR_END="1999"
 
-./xmlchange DATM_CLMNCEP_YR_END="2023"
 
 ./xmlchange ATM_NCPL="24"
 
-./xmlchange STOP_N="50"
+./xmlchange STOP_N="400"
 ./xmlchange REST_N="20"
 ./xmlchange STOP_OPTION="nyears"
 
-./xmlchange NTASKS_LND="640"
-./xmlchange NTASKS_ATM="50"
-./xmlchange NTASKS_OCN="1"
-./xmlchange NTASKS_WAV="1"
-./xmlchange NTASKS_ICE="1"
-./xmlchange NTASKS_ROF="1"
+./xmlchange NTASKS="1"
+./xmlchange NTASKS_LND="2560"
+./xmlchange NTASKS_ATM="200"
+./xmlchange NTASKS_CPL="200"
 
-./xmlchange NTASKS_PER_INST_OCN="1"
-./xmlchange NTASKS_PER_INST_WAV="1"
-./xmlchange NTASKS_PER_INST_GLC="1"
-./xmlchange NTASKS_PER_INST_ICE="1"
-./xmlchange NTASKS_PER_INST_ROF="1"
-
+./xmlchange NTASKS_PER_INST="1"
 
 ./xmlchange MAX_MPITASKS_PER_NODE="128"
 
